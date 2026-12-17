@@ -9335,6 +9335,159 @@
   "romaji": "Sousei no Onmyouji",
   "genre": ["Action", "Fantasy", "Romance"],
   "type": "TV"
-}
-
+},
+{
+    "en": "Though I Am an Inept Villainess",
+    "jp": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
+    "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den",
+    "genre": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "Horror Collector",
+    "jp": "恐怖コレクター",
+    "romaji": "Kyoufu Collector",
+    "genre": [
+      "Horror",
+      "Mystery",
+      "Supernatural"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "Let's Go Kaikigumi",
+    "jp": "レッツゴー怪奇組",
+    "romaji": "Let's Go Kaikigumi",
+    "genre": [
+      "Comedy",
+      "Horror",
+      "Supernatural"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "You and I Are Polar Opposites",
+    "jp": "正反対な君と僕",
+    "romaji": "Seihantai na Kimi to Boku",
+    "genre": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "Ranpo Kitan: Game of Laplace",
+    "jp": "乱歩奇譚 Game of Laplace",
+    "romaji": "Ranpo Kitan: Game of Laplace",
+    "genre": [
+      "Drama",
+      "Mystery",
+      "Psychological"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "Cyberpunk: Edgerunners 2",
+    "jp": "サイバーパンク: エッジランナーズ2",
+    "romaji": "Saibāpanku: Ejjirannāzu 2",
+    "genre": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "type": "ONA"
+  },
+  {
+    "en": "#I'm Looking for a Zombie",
+    "jp": "#ゾンビさがしてます",
+    "romaji": "#Zombie Sagashitemasu",
+    "genre": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Mystery",
+      "Supernatural"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "Super Psychic Policeman Chojo",
+    "jp": "超巡！超条先輩",
+    "romaji": "Choujun! Choujou Senpai",
+    "genre": [
+      "Comedy",
+      "Slice of Life"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "My Ribdiculous Reincarnation",
+    "jp": "女神「異世界転生何になりたいですか」 俺「勇者の肋骨で」",
+    "romaji": "Megami \"Isekai Tensei Nani ni Naritai desu ka\" Ore \"Yuusha no Rokkotsu de\"",
+    "genre": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "Red River",
+    "jp": "天は赤い河のほとり",
+    "romaji": "Sora wa Akai Kawa no Hotori",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "Tetsuryou! Meet with Tetsudou Musume",
+    "jp": "てつりょー！meet with 鉄道むすめ",
+    "romaji": "Tetsuryou! meet with Tetsudou Musume",
+    "genre": [
+      "Slice of Life"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "Fool Night",
+    "jp": "フールナイト",
+    "romaji": "Fool Night",
+    "genre": [
+      "Drama",
+      "Psychological",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "type": "ONA"
+  },
+  {
+    "en": "Botan Kamiina Fully Blossoms When Drunk",
+    "jp": "上伊那ぼたん、酔へる姿は百合の花",
+    "romaji": "Kamiina Botan, Yoeru Sugata wa Yuri no Hana",
+    "genre": [
+      "Comedy",
+      "Romance",
+      "Slice of Life"
+    ],
+    "type": "TV"
+  },
+  {
+    "en": "FX Fighter Kurumi-chan",
+    "jp": "FX戦士くるみちゃん",
+    "romaji": "FX Senshi Kurumi-chan",
+    "genre": [
+      "Drama",
+      "Slice of Life"
+    ],
+    "type": "TV"
+  }
 ]
